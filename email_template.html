@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Connecting</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            color: #1a1a1a;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9fb;
+        }
+        .container {
+            max-width: 600px;
+            margin: 20px auto;
+            padding: 30px;
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+            border: 1px solid #e1e4e8;
+        }
+        .header {
+            margin-bottom: 24px;
+        }
+        .content {
+            font-size: 16px;
+            color: #333333;
+        }
+        .footer {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #eaeaea;
+            font-size: 14px;
+            color: #666666;
+        }
+        .highlight {
+            color: #6366f1;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h3>Hello {first_name},</h3>
+        </div>
+        <div class="content">
+            <p>I was researching growing organizations in the industry and came across your profile as the <span class="highlight">{title}</span> at <span class="highlight">{company}</span>.</p>
+            
+            <p>Given your role, I wanted to connect and share some insights on how we have helped lookalike teams streamline their operations and accelerate customer acquisition.</p>
+            
+            <p>Would you be open to a brief 10-minute chat sometime next week to see if there is a mutual fit?</p>
+        </div>
+        <div class="footer">
+            <p>Best regards,</p>
+            <p><strong>{sender_name}</strong></p>
+        </div>
+    </div>
+</body>
+</html>
